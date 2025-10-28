@@ -1,4 +1,4 @@
-# 💇‍♀️ Perfect Cut Hair Salon — Windows Forms App
+# 💇‍♀️ Perfect Cut Hair Salon - Windows Forms App
 
 **Author:** Ashutosh Vyas  
 **Course:** C# Programming – Lab 3B  
